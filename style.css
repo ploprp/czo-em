@@ -69,7 +69,7 @@ button:active {
     position: relative;
     flex: 2.5 1 0;
     min-height: 0;
-    background: rgba(5, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.08);
     border: 2px solid rgba(255, 255, 255, 0.15);
     border-radius: 28px;
     display: flex;
