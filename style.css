@@ -175,3 +175,17 @@ button:active {
 #koniec button:active {
     filter: brightness(1.15);
 }
+
+#slowo p:not(#haslo) {
+    position: absolute;
+    top: 50%;
+    left: 22%;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+    transform: translateY(-50%) rotate(90deg);
+    transform-origin: center;
+    z-index: 2;
+}
