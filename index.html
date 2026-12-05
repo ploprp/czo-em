@@ -8,9 +8,12 @@
 </head>
 <body>
     <div id="main_gry">
-        <div id="dobrze"><button onclick="next(1,1)">Dobrze</button></div>
-        <div id="slowo"><p id="haslo"></p></div>
-        <div id="zle"><button onclick="next(0,1)">Źle</button></div>
+        <div id="dobrze"><button onclick="next(1)">Dobrze</button></div>
+        <div id="slowo">
+            <p id="haslo"></p>
+            <p>00:<label id="czas"></label></p>
+        </div>
+        <div id="zle"><button onclick="next(0)">Źle</button></div>
     </div>
     <div id="koniec">
         <p id="pkt"></p>
