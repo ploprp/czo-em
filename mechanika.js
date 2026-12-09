@@ -16,7 +16,7 @@ function next(ile) {
     runda+=1;
     punkty+=ile;
     console.log(hasla_dlugosc);
-    if(runda>11) {
+    if(runda>16) {
         document.querySelector("#pkt").innerText=`${punkty}`;
         idg.style.display="none";
         koniec.style.display="block";
