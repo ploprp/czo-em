@@ -1,5 +1,6 @@
 const hasla = [
     // Postacie z bajek, filmów i gier (20)
+    'Człowiek człowiekowi wilkim, a kiwi kiwi kiwi',
     'Shrek',
     'Harry Potter',
     'Darth Vader',
