@@ -86,3 +86,12 @@ function pokazNiebieskiGradient() {
     }, { once: true });
   }, 1000);
 }
+
+function ponownie() {
+  runda=1;
+  hasla_dlugosc = hasla.length;
+  punkty=0;
+  idg.style.display="flex";
+  koniec.style.display="none";
+  next(0)
+}
