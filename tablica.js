@@ -592,7 +592,6 @@ const hasla = [
     'Rosja',
     'Rumunia',
     'Saint Kitts i Nevis',
-    'Święte kociaki i nivea',
     'Salwador',
     'Senegal',
     'Serbia',
@@ -1437,7 +1436,6 @@ const hasla = [
     'Hałas',
     'Ciemność',
     'Światło',
-    'Patrik Kapustočka',
     // Czynności i zachowania
     'Karmienie gołębi',
     'Głaskanie kota',
@@ -1831,4 +1829,20 @@ const hasla = [
     'Widzew Łódź',
     'Wisła Kraków',
     'Zagłębie Lubin',
-];
+    // Jaja wielkanocne
+    'Żółta trawa',
+    'Patrik Kapustočka',
+    'Święte kociaki i nivea',
+    'Stożek',
+    'Walec',
+    'Okrąg',
+    'Romb;,
+    'Müllermilch',
+    'Piłka jest okrągła, a bramki są dwie',
+    'Piłka może przejść, zawodnik nie',
+    'Kaziemierz Górski',
+    'Dopóki piłka w grze, wszystko jest możliwe',
+    'Ty do mnie, ja do ciebie',
+    'Niemcy proszę pana, niemcy',
+    'Jasne',
+]
