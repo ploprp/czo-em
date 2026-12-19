@@ -1836,7 +1836,7 @@ const hasla = [
     'Stożek',
     'Walec',
     'Okrąg',
-    'Romb;,
+    'Romb',
     'Müllermilch',
     'Piłka jest okrągła, a bramki są dwie',
     'Piłka może przejść, zawodnik nie',
