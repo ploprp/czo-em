@@ -1,5 +1,6 @@
 const hasla = [
     // Postacie
+    "Florentino Pérez",
     "Święty Mikołaj",
     "Renifer Rudolf",
     "Elf",
